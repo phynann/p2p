@@ -1,0 +1,13 @@
+target/
+*.class
+*.log
+.idea/
+.vscode/
+*.iml
+.DS_Store
+*.swp
+*.tmp
+*.key
+*.pem
+/downloads/
+/data/

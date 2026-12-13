@@ -1,0 +1,9 @@
+flowchart LR
+    PeerA[Peer A: upload and download] <-->|direct TCP pieces| PeerB[Peer B: upload and download]
+    PeerA <-->|direct TCP pieces| PeerC[Peer C: upload and download]
+    PeerB <-->|direct TCP pieces| PeerC
+    PeerA -->|discovery only| Tracker[Tracker]
+    PeerB -->|discovery only| Tracker
+    PeerC -->|discovery only| Tracker
+    PeerA --> Security[SHA-256 and signature checks]
+    PeerA --> Downloader[Piece scheduling and reconstruction]
